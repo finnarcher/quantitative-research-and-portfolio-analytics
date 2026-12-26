@@ -78,7 +78,7 @@ quant-research-project/
 
 ## Installation
 
-The project was developed on macOS using Python 3.14.6 on macOS with Apple Clang and a C++17-compatible compiler.
+The project was developed on macOS using Python 3.14.6 with Apple Clang and a C++17-compatible compiler.
 
 ```bash
 python3 -m venv .venv

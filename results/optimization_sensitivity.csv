@@ -1,0 +1,241 @@
+Strategy,Asset,Parameter,Shock,Allocation Change,Window Start,Window End
+Minimum Variance,SPY,Expected Return,-0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,SPY,Expected Return,-0.01,0.07323387601403573,2019-01-03,2020-01-02
+Minimum Variance,SPY,Volatility,-0.05,0.025425514444748724,2019-01-03,2020-01-02
+Maximum Sharpe,SPY,Volatility,-0.05,0.013600113566241617,2019-01-03,2020-01-02
+Minimum Variance,SPY,Expected Return,0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,SPY,Expected Return,0.01,0.007882976546556838,2019-01-03,2020-01-02
+Minimum Variance,SPY,Volatility,0.05,0.02242318194571206,2019-01-03,2020-01-02
+Maximum Sharpe,SPY,Volatility,0.05,0.09838961948053987,2019-01-03,2020-01-02
+Minimum Variance,QQQ,Expected Return,-0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,QQQ,Expected Return,-0.01,2.4503527232238993e-05,2019-01-03,2020-01-02
+Minimum Variance,QQQ,Volatility,-0.05,0.001080366728594369,2019-01-03,2020-01-02
+Maximum Sharpe,QQQ,Volatility,-0.05,0.0951995265948291,2019-01-03,2020-01-02
+Minimum Variance,QQQ,Expected Return,0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,QQQ,Expected Return,0.01,0.04810585950632423,2019-01-03,2020-01-02
+Minimum Variance,QQQ,Volatility,0.05,3.16453474218311e-09,2019-01-03,2020-01-02
+Maximum Sharpe,QQQ,Volatility,0.05,8.319609276129473e-06,2019-01-03,2020-01-02
+Minimum Variance,IWM,Expected Return,-0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,IWM,Expected Return,-0.01,1.3368278122261283e-05,2019-01-03,2020-01-02
+Minimum Variance,IWM,Volatility,-0.05,0.01894794621835179,2019-01-03,2020-01-02
+Maximum Sharpe,IWM,Volatility,-0.05,7.953919757150667e-06,2019-01-03,2020-01-02
+Minimum Variance,IWM,Expected Return,0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,IWM,Expected Return,0.01,1.5202221482203814e-05,2019-01-03,2020-01-02
+Minimum Variance,IWM,Volatility,0.05,0.012488963156202121,2019-01-03,2020-01-02
+Maximum Sharpe,IWM,Volatility,0.05,8.671990871949011e-06,2019-01-03,2020-01-02
+Minimum Variance,IEF,Expected Return,-0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,IEF,Expected Return,-0.01,0.45481524486712277,2019-01-03,2020-01-02
+Minimum Variance,IEF,Volatility,-0.05,0.011967807207411951,2019-01-03,2020-01-02
+Maximum Sharpe,IEF,Volatility,-0.05,0.10611336261853535,2019-01-03,2020-01-02
+Minimum Variance,IEF,Expected Return,0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,IEF,Expected Return,0.01,0.12937152573243516,2019-01-03,2020-01-02
+Minimum Variance,IEF,Volatility,0.05,0.01409269615708777,2019-01-03,2020-01-02
+Maximum Sharpe,IEF,Volatility,0.05,0.1331179055479197,2019-01-03,2020-01-02
+Minimum Variance,TLT,Expected Return,-0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,TLT,Expected Return,-0.01,0.07879615309360172,2019-01-03,2020-01-02
+Minimum Variance,TLT,Volatility,-0.05,0.00010110173964954869,2019-01-03,2020-01-02
+Maximum Sharpe,TLT,Volatility,-0.05,0.11654779487153351,2019-01-03,2020-01-02
+Minimum Variance,TLT,Expected Return,0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,TLT,Expected Return,0.01,0.1981494485090549,2019-01-03,2020-01-02
+Minimum Variance,TLT,Volatility,0.05,0.004705748296973179,2019-01-03,2020-01-02
+Maximum Sharpe,TLT,Volatility,0.05,0.07879672413836354,2019-01-03,2020-01-02
+Minimum Variance,GLD,Expected Return,-0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,GLD,Expected Return,-0.01,0.033699644404696624,2019-01-03,2020-01-02
+Minimum Variance,GLD,Volatility,-0.05,3.3077266609513492e-09,2019-01-03,2020-01-02
+Maximum Sharpe,GLD,Volatility,-0.05,0.02992471092199689,2019-01-03,2020-01-02
+Minimum Variance,GLD,Expected Return,0.01,0.0,2019-01-03,2020-01-02
+Maximum Sharpe,GLD,Expected Return,0.01,0.03495097615818893,2019-01-03,2020-01-02
+Minimum Variance,GLD,Volatility,0.05,0.004238598069869635,2019-01-03,2020-01-02
+Maximum Sharpe,GLD,Volatility,0.05,0.02603225873159442,2019-01-03,2020-01-02
+Minimum Variance,SPY,Expected Return,-0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,SPY,Expected Return,-0.01,4.664366837489457e-06,2020-01-03,2020-12-31
+Minimum Variance,SPY,Volatility,-0.05,0.0067572966462372585,2020-01-03,2020-12-31
+Maximum Sharpe,SPY,Volatility,-0.05,4.981767334652773e-06,2020-01-03,2020-12-31
+Minimum Variance,SPY,Expected Return,0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,SPY,Expected Return,0.01,2.53124336843358e-06,2020-01-03,2020-12-31
+Minimum Variance,SPY,Volatility,0.05,0.006126739340784725,2020-01-03,2020-12-31
+Maximum Sharpe,SPY,Volatility,0.05,6.288700122255767e-06,2020-01-03,2020-12-31
+Minimum Variance,QQQ,Expected Return,-0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,QQQ,Expected Return,-0.01,0.002789817317941946,2020-01-03,2020-12-31
+Minimum Variance,QQQ,Volatility,-0.05,4.057845235731208e-05,2020-01-03,2020-12-31
+Maximum Sharpe,QQQ,Volatility,-0.05,0.011355472893353103,2020-01-03,2020-12-31
+Minimum Variance,QQQ,Expected Return,0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,QQQ,Expected Return,0.01,0.0027189738215387792,2020-01-03,2020-12-31
+Minimum Variance,QQQ,Volatility,0.05,1.3693167356937133e-10,2020-01-03,2020-12-31
+Maximum Sharpe,QQQ,Volatility,0.05,0.01032022718530589,2020-01-03,2020-12-31
+Minimum Variance,IWM,Expected Return,-0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,IWM,Expected Return,-0.01,4.66201679599513e-06,2020-01-03,2020-12-31
+Minimum Variance,IWM,Volatility,-0.05,2.8396825931889007e-05,2020-01-03,2020-12-31
+Maximum Sharpe,IWM,Volatility,-0.05,6.73057442326931e-06,2020-01-03,2020-12-31
+Minimum Variance,IWM,Expected Return,0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,IWM,Expected Return,0.01,2.530979656454842e-06,2020-01-03,2020-12-31
+Minimum Variance,IWM,Volatility,0.05,2.4467220814837163e-11,2020-01-03,2020-12-31
+Maximum Sharpe,IWM,Volatility,0.05,4.839608281461908e-06,2020-01-03,2020-12-31
+Minimum Variance,IEF,Expected Return,-0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,IEF,Expected Return,-0.01,0.02290195628095247,2020-01-03,2020-12-31
+Minimum Variance,IEF,Volatility,-0.05,0.006417713462777007,2020-01-03,2020-12-31
+Maximum Sharpe,IEF,Volatility,-0.05,0.015424992998101482,2020-01-03,2020-12-31
+Minimum Variance,IEF,Expected Return,0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,IEF,Expected Return,0.01,0.019079506869393175,2020-01-03,2020-12-31
+Minimum Variance,IEF,Volatility,0.05,0.006419449073585196,2020-01-03,2020-12-31
+Maximum Sharpe,IEF,Volatility,0.05,0.015321724172449626,2020-01-03,2020-12-31
+Minimum Variance,TLT,Expected Return,-0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,TLT,Expected Return,-0.01,4.994366283298795e-06,2020-01-03,2020-12-31
+Minimum Variance,TLT,Volatility,-0.05,4.2389286548669425e-08,2020-01-03,2020-12-31
+Maximum Sharpe,TLT,Volatility,-0.05,4.142971896118089e-06,2020-01-03,2020-12-31
+Minimum Variance,TLT,Expected Return,0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,TLT,Expected Return,0.01,5.114266072107872e-06,2020-01-03,2020-12-31
+Minimum Variance,TLT,Volatility,0.05,2.2487741198431617e-10,2020-01-03,2020-12-31
+Maximum Sharpe,TLT,Volatility,0.05,1.0372342858556821e-05,2020-01-03,2020-12-31
+Minimum Variance,GLD,Expected Return,-0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,GLD,Expected Return,-0.01,0.010211784007905182,2020-01-03,2020-12-31
+Minimum Variance,GLD,Volatility,-0.05,2.154344639147204e-05,2020-01-03,2020-12-31
+Maximum Sharpe,GLD,Volatility,-0.05,0.014249926064029174,2020-01-03,2020-12-31
+Minimum Variance,GLD,Expected Return,0.01,0.0,2020-01-03,2020-12-31
+Maximum Sharpe,GLD,Expected Return,0.01,0.010261075335014833,2020-01-03,2020-12-31
+Minimum Variance,GLD,Volatility,0.05,1.573389964235753e-11,2020-01-03,2020-12-31
+Maximum Sharpe,GLD,Volatility,0.05,0.011977272169491467,2020-01-03,2020-12-31
+Minimum Variance,SPY,Expected Return,-0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,SPY,Expected Return,-0.01,2.2188659778098035e-15,2021-01-04,2021-12-31
+Minimum Variance,SPY,Volatility,-0.05,0.021330854991550758,2021-01-04,2021-12-31
+Maximum Sharpe,SPY,Volatility,-0.05,3.514673961094878e-16,2021-01-04,2021-12-31
+Minimum Variance,SPY,Expected Return,0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,SPY,Expected Return,0.01,2.393580988819557e-16,2021-01-04,2021-12-31
+Minimum Variance,SPY,Volatility,0.05,0.01845275946748276,2021-01-04,2021-12-31
+Maximum Sharpe,SPY,Volatility,0.05,7.32087540263456e-15,2021-01-04,2021-12-31
+Minimum Variance,QQQ,Expected Return,-0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,QQQ,Expected Return,-0.01,3.115945297584615e-16,2021-01-04,2021-12-31
+Minimum Variance,QQQ,Volatility,-0.05,7.4324922195906575e-06,2021-01-04,2021-12-31
+Maximum Sharpe,QQQ,Volatility,-0.05,1.0527930078348168e-15,2021-01-04,2021-12-31
+Minimum Variance,QQQ,Expected Return,0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,QQQ,Expected Return,0.01,1.7413508774876066e-16,2021-01-04,2021-12-31
+Minimum Variance,QQQ,Volatility,0.05,1.816139219193998e-05,2021-01-04,2021-12-31
+Maximum Sharpe,QQQ,Volatility,0.05,3.6167668257158804e-16,2021-01-04,2021-12-31
+Minimum Variance,IWM,Expected Return,-0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,IWM,Expected Return,-0.01,2.258775093869378e-16,2021-01-04,2021-12-31
+Minimum Variance,IWM,Volatility,-0.05,0.007706039985233263,2021-01-04,2021-12-31
+Maximum Sharpe,IWM,Volatility,-0.05,1.230792344048721e-16,2021-01-04,2021-12-31
+Minimum Variance,IWM,Expected Return,0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,IWM,Expected Return,0.01,2.1343628330866817e-16,2021-01-04,2021-12-31
+Minimum Variance,IWM,Volatility,0.05,0.007018288701755979,2021-01-04,2021-12-31
+Maximum Sharpe,IWM,Volatility,0.05,4.253727030405958e-16,2021-01-04,2021-12-31
+Minimum Variance,IEF,Expected Return,-0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,IEF,Expected Return,-0.01,1.167154118772249e-15,2021-01-04,2021-12-31
+Minimum Variance,IEF,Volatility,-0.05,0.012141446815843041,2021-01-04,2021-12-31
+Maximum Sharpe,IEF,Volatility,-0.05,3.6157442203036543e-16,2021-01-04,2021-12-31
+Minimum Variance,IEF,Expected Return,0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,IEF,Expected Return,0.01,2.551074691268823e-16,2021-01-04,2021-12-31
+Minimum Variance,IEF,Volatility,0.05,0.012696818143172512,2021-01-04,2021-12-31
+Maximum Sharpe,IEF,Volatility,0.05,3.6232122313285544e-16,2021-01-04,2021-12-31
+Minimum Variance,TLT,Expected Return,-0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,TLT,Expected Return,-0.01,2.4384360719100814e-16,2021-01-04,2021-12-31
+Minimum Variance,TLT,Volatility,-0.05,4.990318813518447e-05,2021-01-04,2021-12-31
+Maximum Sharpe,TLT,Volatility,-0.05,1.7151636298167538e-16,2021-01-04,2021-12-31
+Minimum Variance,TLT,Expected Return,0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,TLT,Expected Return,0.01,1.8908015009806542e-16,2021-01-04,2021-12-31
+Minimum Variance,TLT,Volatility,0.05,9.98322910852836e-05,2021-01-04,2021-12-31
+Maximum Sharpe,TLT,Volatility,0.05,4.30211803466204e-16,2021-01-04,2021-12-31
+Minimum Variance,GLD,Expected Return,-0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,GLD,Expected Return,-0.01,3.758408263083095e-16,2021-01-04,2021-12-31
+Minimum Variance,GLD,Volatility,-0.05,0.00016430949679934322,2021-01-04,2021-12-31
+Maximum Sharpe,GLD,Volatility,-0.05,5.168878993348341e-16,2021-01-04,2021-12-31
+Minimum Variance,GLD,Expected Return,0.01,0.0,2021-01-04,2021-12-31
+Maximum Sharpe,GLD,Expected Return,0.01,4.1348054078545743e-16,2021-01-04,2021-12-31
+Minimum Variance,GLD,Volatility,0.05,0.0001275357802736015,2021-01-04,2021-12-31
+Maximum Sharpe,GLD,Volatility,0.05,2.6087418949726434e-16,2021-01-04,2021-12-31
+Minimum Variance,SPY,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,SPY,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Minimum Variance,SPY,Volatility,-0.05,0.01298903012410017,2022-01-03,2023-01-03
+Maximum Sharpe,SPY,Volatility,-0.05,2.3903057506614015e-10,2022-01-03,2023-01-03
+Minimum Variance,SPY,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,SPY,Expected Return,0.01,4.751158031810418e-12,2022-01-03,2023-01-03
+Minimum Variance,SPY,Volatility,0.05,0.01109141703447654,2022-01-03,2023-01-03
+Maximum Sharpe,SPY,Volatility,0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,QQQ,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,QQQ,Expected Return,-0.01,2.657656861794949e-13,2022-01-03,2023-01-03
+Minimum Variance,QQQ,Volatility,-0.05,8.298731950840142e-06,2022-01-03,2023-01-03
+Maximum Sharpe,QQQ,Volatility,-0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,QQQ,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,QQQ,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Minimum Variance,QQQ,Volatility,0.05,4.740008541811511e-05,2022-01-03,2023-01-03
+Maximum Sharpe,QQQ,Volatility,0.05,6.790131806966647e-13,2022-01-03,2023-01-03
+Minimum Variance,IWM,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,IWM,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Minimum Variance,IWM,Volatility,-0.05,5.953030204452422e-05,2022-01-03,2023-01-03
+Maximum Sharpe,IWM,Volatility,-0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,IWM,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,IWM,Expected Return,0.01,2.6341414203293993e-10,2022-01-03,2023-01-03
+Minimum Variance,IWM,Volatility,0.05,4.9687541835481424e-05,2022-01-03,2023-01-03
+Maximum Sharpe,IWM,Volatility,0.05,1.595620067122443e-15,2022-01-03,2023-01-03
+Minimum Variance,IEF,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,IEF,Expected Return,-0.01,1.338450274803026e-12,2022-01-03,2023-01-03
+Minimum Variance,IEF,Volatility,-0.05,0.03676410865095098,2022-01-03,2023-01-03
+Maximum Sharpe,IEF,Volatility,-0.05,3.276630644530552e-13,2022-01-03,2023-01-03
+Minimum Variance,IEF,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,IEF,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Minimum Variance,IEF,Volatility,0.05,0.03739954365336497,2022-01-03,2023-01-03
+Maximum Sharpe,IEF,Volatility,0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,TLT,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,TLT,Expected Return,-0.01,1.3076410927401075e-12,2022-01-03,2023-01-03
+Minimum Variance,TLT,Volatility,-0.05,0.00010423105802264065,2022-01-03,2023-01-03
+Maximum Sharpe,TLT,Volatility,-0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,TLT,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,TLT,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Minimum Variance,TLT,Volatility,0.05,3.293955969886938e-05,2022-01-03,2023-01-03
+Maximum Sharpe,TLT,Volatility,0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,GLD,Expected Return,-0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,GLD,Expected Return,-0.01,1.2843078237617241e-12,2022-01-03,2023-01-03
+Minimum Variance,GLD,Volatility,-0.05,0.03361845953081745,2022-01-03,2023-01-03
+Maximum Sharpe,GLD,Volatility,-0.05,0.0,2022-01-03,2023-01-03
+Minimum Variance,GLD,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Maximum Sharpe,GLD,Expected Return,0.01,0.0,2022-01-03,2023-01-03
+Minimum Variance,GLD,Volatility,0.05,0.02915091009005826,2022-01-03,2023-01-03
+Maximum Sharpe,GLD,Volatility,0.05,4.649446817590298e-12,2022-01-03,2023-01-03
+Minimum Variance,SPY,Expected Return,-0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,SPY,Expected Return,-0.01,1.1683975227764602e-09,2023-01-04,2024-01-04
+Minimum Variance,SPY,Volatility,-0.05,0.024017903392982078,2023-01-04,2024-01-04
+Maximum Sharpe,SPY,Volatility,-0.05,7.77170772579064e-09,2023-01-04,2024-01-04
+Minimum Variance,SPY,Expected Return,0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,SPY,Expected Return,0.01,5.361879671837342e-09,2023-01-04,2024-01-04
+Minimum Variance,SPY,Volatility,0.05,0.022055951982370786,2023-01-04,2024-01-04
+Maximum Sharpe,SPY,Volatility,0.05,1.9067646389444112e-08,2023-01-04,2024-01-04
+Minimum Variance,QQQ,Expected Return,-0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,QQQ,Expected Return,-0.01,0.005173334797072196,2023-01-04,2024-01-04
+Minimum Variance,QQQ,Volatility,-0.05,9.086923070110578e-05,2023-01-04,2024-01-04
+Maximum Sharpe,QQQ,Volatility,-0.05,0.019712497653889487,2023-01-04,2024-01-04
+Minimum Variance,QQQ,Expected Return,0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,QQQ,Expected Return,0.01,0.004986858392367315,2023-01-04,2024-01-04
+Minimum Variance,QQQ,Volatility,0.05,9.098101959024605e-05,2023-01-04,2024-01-04
+Maximum Sharpe,QQQ,Volatility,0.05,0.01966628460439546,2023-01-04,2024-01-04
+Minimum Variance,IWM,Expected Return,-0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,IWM,Expected Return,-0.01,2.5856592178973687e-09,2023-01-04,2024-01-04
+Minimum Variance,IWM,Volatility,-0.05,3.398338631181082e-05,2023-01-04,2024-01-04
+Maximum Sharpe,IWM,Volatility,-0.05,7.941145054039132e-09,2023-01-04,2024-01-04
+Minimum Variance,IWM,Expected Return,0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,IWM,Expected Return,0.01,8.91241207502261e-09,2023-01-04,2024-01-04
+Minimum Variance,IWM,Volatility,0.05,8.74096720202586e-05,2023-01-04,2024-01-04
+Maximum Sharpe,IWM,Volatility,0.05,3.345665638335149e-09,2023-01-04,2024-01-04
+Minimum Variance,IEF,Expected Return,-0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,IEF,Expected Return,-0.01,1.6351459836128976e-08,2023-01-04,2024-01-04
+Minimum Variance,IEF,Volatility,-0.05,0.045269827846923905,2023-01-04,2024-01-04
+Maximum Sharpe,IEF,Volatility,-0.05,3.4319104814105535e-09,2023-01-04,2024-01-04
+Minimum Variance,IEF,Expected Return,0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,IEF,Expected Return,0.01,8.68540887394362e-09,2023-01-04,2024-01-04
+Minimum Variance,IEF,Volatility,0.05,0.04368623632016603,2023-01-04,2024-01-04
+Maximum Sharpe,IEF,Volatility,0.05,8.146105411440187e-09,2023-01-04,2024-01-04
+Minimum Variance,TLT,Expected Return,-0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,TLT,Expected Return,-0.01,7.3863851109446875e-09,2023-01-04,2024-01-04
+Minimum Variance,TLT,Volatility,-0.05,6.030110144132527e-05,2023-01-04,2024-01-04
+Maximum Sharpe,TLT,Volatility,-0.05,8.1825931754026e-09,2023-01-04,2024-01-04
+Minimum Variance,TLT,Expected Return,0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,TLT,Expected Return,0.01,1.1680278345337507e-08,2023-01-04,2024-01-04
+Minimum Variance,TLT,Volatility,0.05,4.3250908611535316e-05,2023-01-04,2024-01-04
+Maximum Sharpe,TLT,Volatility,0.05,8.074825322762667e-09,2023-01-04,2024-01-04
+Minimum Variance,GLD,Expected Return,-0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,GLD,Expected Return,-0.01,0.025893634059622386,2023-01-04,2024-01-04
+Minimum Variance,GLD,Volatility,-0.05,0.030162879240620756,2023-01-04,2024-01-04
+Maximum Sharpe,GLD,Volatility,-0.05,0.02069822805836702,2023-01-04,2024-01-04
+Minimum Variance,GLD,Expected Return,0.01,0.0,2023-01-04,2024-01-04
+Maximum Sharpe,GLD,Expected Return,0.01,0.024217032741992998,2023-01-04,2024-01-04
+Minimum Variance,GLD,Volatility,0.05,0.025882541730120494,2023-01-04,2024-01-04
+Maximum Sharpe,GLD,Volatility,0.05,0.018773109863474798,2023-01-04,2024-01-04
